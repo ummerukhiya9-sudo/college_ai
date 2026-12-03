@@ -1,0 +1,8 @@
+{
+  "name": "CampusConnect AI",
+  "description": "AI-Powered College Information Assistant Using Retrieval-Augmented Generation (RAG) grounded in verified institutional documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
